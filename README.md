@@ -1,44 +1,25 @@
-# Recurso Auxílio Feliciterapia
+# recurso-auxilio-feliciterapia
 
-Ferramenta de **apoio a um recurso terapêutico** do projeto **Feliciterapia** — terapia com brincadeiras.
+Exercício de atenção e lateralidade com setas, para apoiar um recurso terapêutico do projeto [Feliciterapia](https://www.instagram.com/feliciterapia/).
 
-Este é um site simples, **somente frontend** (HTML, CSS e JavaScript puro, sem bibliotecas), pensado para ser usado durante as atividades — inclusive com **pessoas idosas**. Por isso, a interface foi feita com **baixa carga cognitiva**: telas limpas, fonte grande, alto contraste e um único foco por vez.
+[English](README.en.md)
 
-🔗 Instagram do projeto: **[@feliciterapia](https://www.instagram.com/feliciterapia/)**
+[Abrir no navegador](https://recurso-auxilio-feliciterapia.vercel.app)
 
-## A brincadeira
+## Problema
 
-Um exercício de **atenção e lateralidade**:
+A atividade é usada também com pessoas idosas, então a tela precisa exigir pouco: fonte grande, alto contraste e um foco por vez.
 
-1. Na tela inicial, escolha quantos **segundos** a seta ficará escondida entre uma aparição e outra (padrão: **3 segundos**) e toque em **Iniciar brincadeira**.
-2. Uma **seta grande** aparece apontando para a **esquerda** ou **direita** (aleatório) e permanece visível por **2 segundos**.
-3. A seta **some** pelo intervalo escolhido e, em seguida, **reaparece** apontando para um lado aleatório novamente — repetindo até parar.
-4. Um botão discreto no canto (ou a tecla **Esc**) **para** a brincadeira e volta à tela inicial.
+## Como funciona
 
-## Como usar
+1. Escolha quantos segundos a seta fica escondida (de 1 a 10, padrão 3) e inicie.
+2. Depois de uma contagem de três, uma seta para a esquerda ou para a direita, sorteada, aparece por 2 segundos.
+3. A seta some pelo intervalo escolhido e volta, até apertar o botão de parar ou `Esc`.
 
-Basta abrir o arquivo `index.html` em qualquer navegador moderno — não é necessário servidor nem instalação.
+## Como rodar
 
-```bash
-open index.html
-```
+Abra `index.html` no navegador. HTML, CSS e JavaScript puros, sem instalação.
 
-## Estrutura
+## Autoria
 
-```
-index.html   # as duas telas (início e foco)
-styles.css   # identidade visual e layout (tokens de cor da marca)
-app.js       # lógica do ciclo da seta
-assets/      # logotipo (PNG/WebP) e favicons
-```
-
-## Identidade visual
-
-Paleta extraída do logotipo da Feliciterapia:
-
-| Cor | Uso | Hex |
-|-----|-----|-----|
-| 🔴 Vermelho | Marca / destaque | `#E10A28` |
-| 🔵 Azul | Ação / seta / sorriso | `#3352A3` |
-| 🌸 Rosa | Apoio / decorativo | `#FDADCD` |
-| ⚪ Branco quente | Fundo | `#FDF9F8` |
+Juan Henrique Aguiar Paes. O logotipo é do projeto Feliciterapia.
